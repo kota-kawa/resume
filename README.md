@@ -205,6 +205,8 @@ I study how AI agents can select a task-relevant set of resources from large cat
 
 **Research exhibition.** Presented Object Routing at Keio University's [SFC Tech 2026](https://www.tech.sfc.keio.ac.jp/) (Nov 24, 2026, Mita Campus). A poster and live demo showed how the system selects compatible resources and applies policy checks for activation, execution, and output.
 
+**Research presentation.** Presented "Object Routing: Retrieval and Constrained Resource-Set Selection for LLM Agents" (paper in Japanese; Kota Kawagoe, Takashi Hattori) at the 139th meeting of the JSAI Special Interest Group on Knowledge-Based Systems (SIG-KBS) (Dec 4, 2026, Keio University Hiyoshi Campus, hybrid). JSAI Technical Report, SIG-KBS, No. 139, pp. 54–59. DOI: [10.11517/jsaikbs.139.0_54](https://doi.org/10.11517/jsaikbs.139.0_54) → [Paper on J-STAGE](https://www.jstage.jst.go.jp/article/jsaikbs/139/0/139_54/_article/-char/ja/)
+
 ### NCSP'26
 **2026 RISP International Workshop on Nonlinear Circuits, Communications and Signal Processing**
 
@@ -450,6 +452,8 @@ Memory / Skill / Tool / Agentを共通のリソースモデルで扱い、大規
 - **大規模化**：最大10万件規模のカタログを対象とする階層ルーティング
 
 **研究展示**　慶應義塾大学の研究展示イベント [SFC Tech 2026](https://www.tech.sfc.keio.ac.jp/)（2026年11月24日、三田キャンパス）で Object Routing を出展しました。依存関係や競合、権限を考慮したリソース選択と、利用可否・実行許可・出力検査の3段階のポリシー判定を、ポスターと実演デモで紹介しました。
+
+**研究発表**　人工知能学会 第139回 知識ベースシステム研究会（2026年12月4日、慶應義塾大学 日吉キャンパス・ハイブリッド）で「Object Routing: LLM エージェントのための検索と制約付き資源集合選択」（川越 航太・服部 隆志）を発表しました。人工知能学会研究会資料 知識ベースシステム研究会 139回, pp. 54–59。DOI: [10.11517/jsaikbs.139.0_54](https://doi.org/10.11517/jsaikbs.139.0_54) → [論文（J-STAGE）](https://www.jstage.jst.go.jp/article/jsaikbs/139/0/139_54/_article/-char/ja/)
 
 ### NCSP'26
 **2026 RISP International Workshop on Nonlinear Circuits, Communications and Signal Processing**
